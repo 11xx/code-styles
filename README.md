@@ -11,4 +11,5 @@ Each guide follows the same three-part structure:
 ## Guides
 
 - [`haskell-style.md`](haskell-style.md) — GHC2024 Haskell: column-aligned layout, dot-access records without field selectors, typed errors, parse-don't-validate, pure decision cores.
-- C11 style guide — in multi-model design review (coming next).
+- [`c-style.md`](c-style.md) — ISO C11: facts in types/names/assertions before comments, modular translation units, C++26-clean public headers, data-first idioms, explicit ownership and unwinding.
+  - [`c-style.clang-format`](c-style.clang-format) — Companion formatter configuration (copy to `.clang-format`).
